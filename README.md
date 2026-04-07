@@ -13,3 +13,5 @@ One of the awesome things about open source is that you can contribute. Even if 
 # Come say hello world!
 
 Have a question? Just want to introduce yourself? Come say hi on [forum.HappyCoding.io](http://forum.HappyCoding.io)!
+# merci
+merci de me laisser modifier ce readme.
